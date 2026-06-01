@@ -1,0 +1,105 @@
+course_id,course_name,review_text,rating,semester
+MIS310,Information Systems Design,Great course for learning how information systems actually get built. The team project felt like a real consulting engagement and the deadlines were realistic.,4,Fall 2022
+STAT302,Applied Statistics,"Professor was enthusiastic and the course was well-paced. Exams were fair, grading was transparent, and the practical usefulness for data work is obvious.",4,Fall 2022
+MIS310,Information Systems Design,"Learned use-case modeling, data flow diagrams, and system architecture in a way that directly prepared me for my current software analyst role.",4,Fall 2022
+CS401,Algorithms & Complexity,Interesting content on graph algorithms and dynamic programming. Grading on proofs felt somewhat arbitrary — partial credit was inconsistently applied.,4,Fall 2023
+MIS310,Information Systems Design,"Professor brings real industry experience into every lecture. Every technique we learned — use cases, entity-relationship diagrams — was immediately applicable.",5,Spring 2024
+STAT302,Applied Statistics,The Bayesian statistics module was introduced far too abruptly with no prerequisite review. Failed to understand it despite reading the textbook twice.,3,Spring 2024
+ISEM503,Business Analytics,Exams were challenging but fair. Study guides matched what appeared on the tests and the professor was accessible during office hours.,4,Spring 2024
+ISEM503,Business Analytics,Excellent course for building analytical thinking. The professor clarity was outstanding — every lecture built logically on the previous one.,4,Spring 2024
+CS401,Algorithms & Complexity,Good theoretical foundation but more coding implementations alongside proofs would help solidify understanding. The exams were well-calibrated.,4,Spring 2023
+STAT302,Applied Statistics,Solid course. The R assignments were useful but environment setup consumed too much lab time. More focus on interpretation than installation would help.,3,Fall 2023
+ISEM564,Cloud Computing & ML,The workload was overwhelming. Three separate cloud platforms in one semester with weekly assignments and a group project left no time for other classes.,2,Spring 2023
+STAT302,Applied Statistics,Good content but some lectures leaned too heavily on derivations before building intuition. More applied examples before formulas would help learning.,4,Spring 2023
+ISEM503,Business Analytics,"Learned Excel, SQL, and Tableau in a structured way that built toward a cohesive final project. The workload was heavy but balanced across the semester.",5,Fall 2023
+ISEM564,Cloud Computing & ML,"The deadlines were unreasonably tight, especially during midterm week. The course difficulty assumes prior DevOps knowledge that was not listed as a prerequisite.",3,Spring 2024
+ISEM503,Business Analytics,Good course content but the grading on written analysis was subjective. Two people with similar work received different scores without clear explanation.,4,Fall 2022
+CS401,Algorithms & Complexity,Professor lectures moved so fast that taking useful notes was impossible. Felt unsupported for most of the semester. Office hours were rarely available.,3,Spring 2023
+ISEM503,Business Analytics,"The professor explains statistical concepts without drowning you in math. Every technique was tied to a real business problem, which made it memorable.",4,Spring 2023
+ISEM564,Cloud Computing & ML,Hands-on cloud labs were exceptional. We deployed real ML models on AWS and learned how big data pipelines work end-to-end. Best tech course in the program.,4,Spring 2024
+MIS310,Information Systems Design,Decent course but some lectures felt like slide-reading. The hands-on project days were far more valuable than the traditional lecture format.,3,Fall 2022
+CS401,Algorithms & Complexity,"The course difficulty is fine, but grading clarity was nonexistent. Lost 30% on an exam with no written feedback explaining the deductions.",2,Fall 2023
+ISEM503,Business Analytics,"The professor was often unclear in lectures, relying heavily on slides without explanation. Office hours were the only place I could get real help.",1,Spring 2023
+STAT302,Applied Statistics,"The exams tested understanding, not memorization, which I respect. The professor gave detailed feedback on every graded item — rare and appreciated.",4,Spring 2024
+ISEM503,Business Analytics,"Loved the balance of theory and practice. The case studies were engaging, the exams tested real understanding, and grading was always transparent and fair.",4,Fall 2022
+MIS310,Information Systems Design,Solid introduction to IS design. The workload is manageable. Grading criteria were usually clear but the individual assignment rubrics could be tighter.,3,Fall 2023
+STAT302,Applied Statistics,Decent statistics course but the course difficulty ramps sharply after midterm. Students without calculus background will need extra support in the proofs.,3,Spring 2023
+MIS310,Information Systems Design,Loved the agile simulation weeks where we ran actual sprints. The group work was well-structured and every member had a clear responsibility.,5,Fall 2023
+STAT302,Applied Statistics,Good balance of theory and application. The professor sometimes moved too quickly through key concepts. More time on regression diagnostics specifically.,4,Fall 2022
+CS401,Algorithms & Complexity,Best algorithms course I've experienced. The problem sets were challenging in the right way and the professor's teaching style made complexity theory click.,5,Fall 2022
+CS401,Algorithms & Complexity,The course is challenging and the deadlines are strict. Professor is knowledgeable but not always available. Recommend forming a strong study group.,4,Spring 2024
+ISEM564,Cloud Computing & ML,Interesting material but the grading rubric for the final project was vague. Not sure exactly what criteria were used to evaluate our cloud deployment.,3,Spring 2023
+ISEM564,Cloud Computing & ML,Group project required us to build and deploy a cloud-hosted dashboard. It was a lot of work but the real-world relevance made every deadline worth hitting.,5,Spring 2023
+ISEM503,Business Analytics,The analytics tools covered are valuable but the pace jumped from basic Excel to advanced SQL in two weeks. More scaffolding would help beginners.,3,Fall 2022
+CS401,Algorithms & Complexity,The course difficulty is high but the professor is fair and the exam questions are always aligned with what was taught. Great experience overall.,4,Spring 2024
+MIS310,Information Systems Design,Good fundamentals course. Some UML sections felt overly detailed for the scope. More time on agile tooling and less on legacy modeling would modernize it.,3,Spring 2023
+ISEM564,Cloud Computing & ML,Grading was inconsistent across group members. Two of us did most of the work but everyone received the same score regardless of individual contributions.,2,Spring 2023
+CS401,Algorithms & Complexity,Homework took three times the estimated hours every week. Time management became impossible when combined with other courses. Needs recalibration.,2,Fall 2022
+STAT302,Applied Statistics,"Professor was enthusiastic and the course was well-paced. Exams were fair, grading was transparent, and the practical usefulness for data work is obvious.",4,Spring 2024
+ISEM564,Cloud Computing & ML,Excellent balance between theory and hands-on labs. The Spark and Kafka assignments were tough but the professor supported us well throughout the semester.,4,Fall 2022
+STAT302,Applied Statistics,The workload was manageable but the deadlines were clustered at the end of the semester. Better distribution across the term would reduce final-week stress.,4,Spring 2023
+MIS310,Information Systems Design,The group project was interesting but peer evaluation of contributions was subjective. Not all groups had the same level of engagement.,4,Spring 2024
+CS401,Algorithms & Complexity,Professor lectures moved so fast that taking useful notes was impossible. Felt unsupported for most of the semester. Office hours were rarely available.,2,Fall 2022
+MIS310,Information Systems Design,Perfect balance of theory and project work. The grading was transparent with clear rubrics at each milestone. Highly recommend for any MIS student.,5,Fall 2023
+MIS310,Information Systems Design,Group work was poorly managed. One team member contributed almost nothing but received the same grade as the rest of us. No individual accountability.,1,Spring 2023
+STAT302,Applied Statistics,Grading on written interpretations was inconsistent. Two students gave near-identical answers and received very different feedback with no explanation.,1,Spring 2023
+ISEM503,Business Analytics,Decent overview of business analytics. The exams were fair but class participation grading felt unclear. Some lectures were more engaging than others.,4,Spring 2024
+MIS310,Information Systems Design,"The course difficulty was appropriate for an upper-division course. Challenging without being unreasonable, and the professor supported us throughout.",5,Spring 2023
+STAT302,Applied Statistics,Exams were significantly harder than practice problems. The calibration gap was demoralizing — felt prepared but scored much lower than expected.,1,Fall 2022
+STAT302,Applied Statistics,Loved the Bayesian section at the end. The professor introduced it gently and it completely changed how I think about uncertainty and data.,5,Fall 2023
+ISEM564,Cloud Computing & ML,The final project — a fully deployed sentiment analysis service on AWS — was the most impressive thing I've put in my portfolio. Highly recommend this course.,4,Fall 2023
+ISEM503,Business Analytics,"The practical usefulness of this course is unmatched. We built dashboards, ran regressions, and presented to simulated stakeholders — all real-world skills.",5,Spring 2023
+ISEM503,Business Analytics,Best analytics course I've had. The professor used live data in class which made the material feel immediately relevant and useful for any career.,4,Fall 2023
+ISEM564,Cloud Computing & ML,Learned more practical skills here than in any other class. Deploying end-to-end ML pipelines on GCP gave me real confidence going into my internship.,5,Fall 2022
+CS401,Algorithms & Complexity,"Incredibly rigorous and rewarding. The professor builds intuition before proofs, which made even NP-completeness approachable. Exams were hard but fair.",5,Spring 2023
+CS401,Algorithms & Complexity,Interesting content on graph algorithms and dynamic programming. Grading on proofs felt somewhat arbitrary — partial credit was inconsistently applied.,4,Spring 2024
+ISEM503,Business Analytics,Useful skills but the professor moved quickly through visualization techniques. Would benefit from more lab time and fewer lecture slides.,3,Fall 2023
+CS401,Algorithms & Complexity,The exams were far harder than anything covered in lectures or homework. The gap between practice problems and actual exam difficulty was unfair.,3,Spring 2024
+STAT302,Applied Statistics,Best stats course I've taken. The professor explains p-values and confidence intervals without drowning you in formulas. Everything tied to real problems.,4,Spring 2023
+MIS310,Information Systems Design,"The grading rubric changed mid-semester without notice, which was confusing and felt unfair to students who had already submitted work.",1,Fall 2023
+ISEM564,Cloud Computing & ML,Excellent balance between theory and hands-on labs. The Spark and Kafka assignments were tough but the professor supported us well throughout the semester.,4,Spring 2024
+ISEM564,Cloud Computing & ML,"The project focused on practical cloud skills — Docker, Kubernetes, and ML serving. The workload was intense but everything I learned applies directly to my job.",5,Fall 2022
+MIS310,Information Systems Design,"Excellent systems design course. UML, agile sprints, and requirements elicitation were all taught with practical usefulness in mind. Loved it.",5,Fall 2023
+MIS310,Information Systems Design,"Professor brings real industry experience into every lecture. Every technique we learned — use cases, entity-relationship diagrams — was immediately applicable.",5,Spring 2024
+ISEM564,Cloud Computing & ML,Solid introduction to cloud ML. The workload is manageable if you stay on top of the weekly assignments. Some lectures could benefit from more examples.,4,Spring 2024
+ISEM564,Cloud Computing & ML,Solid introduction to cloud ML. The workload is manageable if you stay on top of the weekly assignments. Some lectures could benefit from more examples.,4,Spring 2023
+CS401,Algorithms & Complexity,Solid algorithms coverage but the workload was consistently 10+ hours per week. The course is manageable if you start assignments early and never fall behind.,4,Spring 2024
+ISEM564,Cloud Computing & ML,Good course overall but some cloud lab instructions were confusing. The professor helped but documentation could be clearer. Exams were straightforward.,3,Fall 2022
+CS401,Algorithms & Complexity,The professor knows the material deeply but lectures can move very fast. The course difficulty is real — budget significant time every week.,3,Spring 2023
+ISEM503,Business Analytics,Exam questions covered topics mentioned only once in passing during lecture. Felt disconnected from what was actually taught. Frustrating experience.,1,Fall 2023
+CS401,Algorithms & Complexity,"Hard course, no question, but the professor is exceptional. If you put in the work the payoff in problem-solving skills is enormous.",4,Fall 2023
+MIS310,Information Systems Design,The group project — designing a full IS for a real non-profit — was the most meaningful academic work I've done. Professor clarity was outstanding.,5,Spring 2023
+STAT302,Applied Statistics,Exams were significantly harder than practice problems. The calibration gap was demoralizing — felt prepared but scored much lower than expected.,3,Spring 2024
+STAT302,Applied Statistics,"Outstanding statistics course. The professor tied every concept — hypothesis testing, regression, ANOVA — to real data problems. Genuinely enjoyed this.",5,Fall 2023
+ISEM564,Cloud Computing & ML,Covers a lot in one semester. The ML section felt rushed compared to the cloud infrastructure half. Would benefit from splitting into two courses.,4,Fall 2022
+CS401,Algorithms & Complexity,The professor knows the material deeply but lectures can move very fast. The course difficulty is real — budget significant time every week.,3,Spring 2023
+MIS310,Information Systems Design,"Best group project experience I've had in the program. Clear expectations, fair grading, and real collaborative work on a meaningful IS design.",5,Spring 2024
+ISEM503,Business Analytics,Group work was well-structured. Each member had a clear role in the final analytics project and the professor tracked contributions fairly.,5,Spring 2024
+ISEM564,Cloud Computing & ML,Professor was extremely clear and updated the curriculum with the latest tools like Vertex AI and SageMaker. The group project was challenging but very rewarding.,5,Fall 2022
+CS401,Algorithms & Complexity,The professor explained dynamic programming with such clarity that I finally understood it after struggling in previous courses. Office hours were invaluable.,5,Fall 2023
+STAT302,Applied Statistics,Loved the Bayesian section at the end. The professor introduced it gently and it completely changed how I think about uncertainty and data.,4,Spring 2023
+ISEM564,Cloud Computing & ML,"Every lecture introduced tools I now use at work. The course covers practical usefulness better than anything else, and the professor keeps content current.",4,Fall 2023
+MIS310,Information Systems Design,The professor was approachable and gave useful feedback at every stage of the project. The practical usefulness of the skills is obvious from day one.,5,Fall 2023
+MIS310,Information Systems Design,Good fundamentals course. Some UML sections felt overly detailed for the scope. More time on agile tooling and less on legacy modeling would modernize it.,4,Fall 2022
+ISEM564,Cloud Computing & ML,"Every lecture introduced tools I now use at work. The course covers practical usefulness better than anything else, and the professor keeps content current.",4,Spring 2023
+ISEM564,Cloud Computing & ML,This course bridges cloud infrastructure and machine learning better than anything else I've taken. The assignments were well-scoped and feedback was detailed.,4,Spring 2023
+ISEM503,Business Analytics,Grading clarity was a serious problem. The rubric for the final project changed after submission and some students were graded on criteria never communicated.,2,Spring 2024
+ISEM503,Business Analytics,Grading clarity was a serious problem. The rubric for the final project changed after submission and some students were graded on criteria never communicated.,2,Fall 2023
+ISEM503,Business Analytics,The final project analyzing a real company's data was a highlight. Professor gave detailed rubric feedback and the grading was completely transparent.,4,Spring 2024
+CS401,Algorithms & Complexity,Demanding course that genuinely sharpens your analytical thinking. Every lecture introduced a new technique and the exams tested real mastery.,5,Fall 2023
+STAT302,Applied Statistics,The professor's explanations were often unclear during the inference section. Office hours helped but shouldn't be required to understand core lecture material.,3,Fall 2023
+STAT302,Applied Statistics,Best stats course I've taken. The professor explains p-values and confidence intervals without drowning you in formulas. Everything tied to real problems.,4,Spring 2023
+ISEM564,Cloud Computing & ML,The professor explains complex cloud concepts with clear analogies. Office hours were always helpful and the exams were fair reflections of the lectures.,5,Fall 2023
+CS401,Algorithms & Complexity,"The course difficulty is fine, but grading clarity was nonexistent. Lost 30% on an exam with no written feedback explaining the deductions.",2,Spring 2024
+ISEM503,Business Analytics,"Learned Excel, SQL, and Tableau in a structured way that built toward a cohesive final project. The workload was heavy but balanced across the semester.",5,Fall 2023
+STAT302,Applied Statistics,The professor's explanations were often unclear during the inference section. Office hours helped but shouldn't be required to understand core lecture material.,3,Fall 2022
+MIS310,Information Systems Design,"The course difficulty was appropriate for an upper-division course. Challenging without being unreasonable, and the professor supported us throughout.",4,Spring 2024
+MIS310,Information Systems Design,"Learned use-case modeling, data flow diagrams, and system architecture in a way that directly prepared me for my current software analyst role.",5,Spring 2023
+ISEM503,Business Analytics,The professor made every analytics concept digestible with real business datasets. I now use regression and visualization techniques daily at my internship.,4,Spring 2023
+STAT302,Applied Statistics,The R labs were the highlight. Running actual statistical tests on real datasets made the theory click in a way textbooks never could.,4,Fall 2023
+CS401,Algorithms & Complexity,Workload was extreme and the deadlines gave no buffer. Three proof-heavy assignments due in the same week as midterms nearly broke me.,3,Fall 2023
+ISEM503,Business Analytics,Decent overview of business analytics. The exams were fair but class participation grading felt unclear. Some lectures were more engaging than others.,4,Spring 2023
+CS401,Algorithms & Complexity,Course was excellent. Professor was great.,4,Spring 2025
+CS401,Algorithms & Complexity,Course was excellent. Professor was great.,4,Spring 2025
+ISEM503,Business Analytics,Professor was good.,4,Spring 2025
+ISEM503,Business Analytics,Course quality is good.,4,Spring 2025
